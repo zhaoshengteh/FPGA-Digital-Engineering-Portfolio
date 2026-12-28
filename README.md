@@ -6,7 +6,7 @@ A portfolio of five original, synthesizable, end-to-end verified RTL and FPGA en
 
 ---
 
-## Featured Flagship Project — [FPGA AI Hardware Accelerator](../FPGA-AI-Accelerator)
+## Featured Flagship Project — [FPGA AI Hardware Accelerator](https://github.com/zhaoshengteh/FPGA-AI-Accelerator)
 
 Quantized **INT8 × INT8 → INT32** matrix multiplication and fused **ReLU** accelerator with **AXI4-Lite** control and **AXI4-Stream** data interfaces, benchmarking **Sequential (1 PE)** vs. **Parallel (8 PEs)** vs. **Pipelined Parallel (8 PEs)** microarchitectures end-to-end:
 - **1,572 / 1,572** bit-exact NumPy co-simulation checks passed across all 3 architectures.
@@ -21,11 +21,11 @@ Quantized **INT8 × INT8 → INT32** matrix multiplication and fused **ReLU** ac
 
 | # | Repository | Domain | Key Architecture & Interfaces | Verified Results | Quartus Prime 18.1 (`EP4CE115F29C7`) |
 |---|---|---|---|---|---|
-| 1 | **[FPGA-AI-Accelerator](../FPGA-AI-Accelerator)** *(Flagship)* | AI Hardware / AXI | INT8 GEMM + ReLU, AXI4-Lite + AXI4-Stream, 3 microarchitectures | 1,572/1,572 checks vs NumPy; **9.40× speedup** (`1.084 GOPS`) | `18,153` LEs, `8` DSPs, `2,048` BRAM bits, **76.19 MHz** |
-| 2 | **[Pipelined-RISCV-Processor](../Pipelined-RISCV-Processor)** | Computer Architecture | 5-stage RV32I (37 instrs), forwarding, load-use stall, flush, CPI counters | 4 assembly programs bit-exact vs Python ISS (**CPI 1.22–1.49**) | `3,198` LEs, `1,723` FFs, **60.54 MHz** (+3.48 ns @ 50 MHz) |
-| 3 | **[FPGA-DSP-Accelerator](../FPGA-DSP-Accelerator)** | DSP / Fixed-Point | Q1.15 16-tap AXI4-Stream FIR (Sequential vs Pipelined Transposed) | 1,601/1,601 checks (0 LSB err); **+15.61 dB SNR**; **24.2× speedup** | Pipe: `1,318` LEs, `32` DSPs, **110.29 MHz** (`110.29 MSPS`) |
-| 4 | **[FPGA-CDC-Verification](../FPGA-CDC-Verification)** | CDC & Formal Verification | 2-FF sync, reset bridge, toggle+ACK pulse sync, Gray-code Async FIFO | 226 SV + 4 cocotb regimes + **SymbiYosys Z3 formal PASS** | `82` LEs, **250.0 MHz** restricted Fmax, 15 sync chains |
-| 5 | **[FPGA-Communication-Subsystem](../FPGA-Communication-Subsystem)** | Serial Protocols / SoC | UART (7/8b, parity), 4-mode SPI, open-drain I2C (Sr/stretch), FIFOs, Bridge | 122/122 unit + end-to-end UART→SPI/I2C sensor checks | `983` LEs, `604` FFs, `256` mem bits, **99.36 MHz** |
+| 1 | **[FPGA-AI-Accelerator](https://github.com/zhaoshengteh/FPGA-AI-Accelerator)** *(Flagship)* | AI Hardware / AXI | INT8 GEMM + ReLU, AXI4-Lite + AXI4-Stream, 3 microarchitectures | 1,572/1,572 checks vs NumPy; **9.40× speedup** (`1.084 GOPS`) | `18,153` LEs, `8` DSPs, `2,048` BRAM bits, **76.19 MHz** |
+| 2 | **[Pipelined-RISCV-Processor](https://github.com/zhaoshengteh/Pipelined-RISCV-Processor)** | Computer Architecture | 5-stage RV32I (37 instrs), forwarding, load-use stall, flush, CPI counters | 4 assembly programs bit-exact vs Python ISS (**CPI 1.22–1.49**) | `3,198` LEs, `1,723` FFs, **60.54 MHz** (+3.48 ns @ 50 MHz) |
+| 3 | **[FPGA-DSP-Accelerator](https://github.com/zhaoshengteh/FPGA-DSP-Accelerator)** | DSP / Fixed-Point | Q1.15 16-tap AXI4-Stream FIR (Sequential vs Pipelined Transposed) | 1,601/1,601 checks (0 LSB err); **+15.61 dB SNR**; **24.2× speedup** | Pipe: `1,318` LEs, `32` DSPs, **110.29 MHz** (`110.29 MSPS`) |
+| 4 | **[FPGA-CDC-Verification](https://github.com/zhaoshengteh/FPGA-CDC-Verification)** | CDC & Formal Verification | 2-FF sync, reset bridge, toggle+ACK pulse sync, Gray-code Async FIFO | 226 SV + 4 cocotb regimes + **SymbiYosys Z3 formal PASS** | `82` LEs, **250.0 MHz** restricted Fmax, 15 sync chains |
+| 5 | **[FPGA-Communication-Subsystem](https://github.com/zhaoshengteh/FPGA-Communication-Subsystem)** | Serial Protocols / SoC | UART (7/8b, parity), 4-mode SPI, open-drain I2C (Sr/stretch), FIFOs, Bridge | 122/122 unit + end-to-end UART→SPI/I2C sensor checks | `983` LEs, `604` FFs, `256` mem bits, **99.36 MHz** |
 
 ---
 
@@ -82,4 +82,4 @@ Each repository includes a dedicated `docs/interview-guide.md` (15–16 technica
 - **Degree:** Electronic Engineering Undergraduate (`[University Name]`, Expected `[Year]`)
 - **Email:** `[your.email@example.com]`
 - **LinkedIn:** `[https://linkedin.com/in/your-profile]`
-- **GitHub:** `[https://github.com/your-username]`
+- **GitHub:** https://github.com/zhaoshengteh
